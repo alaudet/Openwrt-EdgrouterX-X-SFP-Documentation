@@ -1,6 +1,9 @@
 # Stock Firmware Edgerouter X or X-SFP Install
 
-These instructions work for both the X an X-SFP versions running the version 2.x firwmare.
+Difficulty Level: Easy
+Time Required: Give yourself plenty of time to read this document and follow the steps. (10-30 minutes) depending on download times.
+
+These instructions work for both the X and X-SFP versions running the version 2.x firmware.
 
 ## Download All Needed Files
 
@@ -17,7 +20,7 @@ These instructions work for both the X an X-SFP versions running the version 2.x
 
 Migrating to Openwrt requires a two step approach. First, you need to install version 21.02. Secondly you will upgrade to the latest version.
 
-1 - Copy and install the reduced size factory image (choose the erx or erx-sfp based on your router model)
+1 - Copy and install the reduced size factory image to the `/tmp` directory on the router. (choose the erx or erx-sfp based on your router model)
 
 connect to port `eth0`
 give your system IP 192.168.1.2
@@ -56,7 +59,13 @@ Upgrade completed
 
 This happens very quickly. You are now on version 21.02 (minimal image)
 
-## Migrate to latest version of Openwrt run Installation Scripts
+Reboot your router by issuing the following command: (dont just pull the plug)
+
+```sh
+/sbin/reboot
+```
+
+## Migrate to the latest version of Openwrt run Installation Scripts
 
 Switch your network cable from `eth0` to `eth1` and login to the router to accept the host.
 
