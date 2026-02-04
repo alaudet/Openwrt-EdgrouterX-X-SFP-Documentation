@@ -1,6 +1,7 @@
 # Stock Firmware Edgerouter X or X-SFP Install
 
 Difficulty Level: Easy
+
 Time Required: Give yourself plenty of time to read this document and follow the steps. (10-30 minutes) depending on download times.
 
 These instructions work for both the X and X-SFP versions running the version 2.x firmware.
@@ -115,7 +116,7 @@ Login to router with ssh and make the /tmp/unbt scripts executable
 cd /tmp && chmod +x ubnt*
 ```
 
-Verify the folder has of the sysupgrade.img file and compare it to the hash you did earlier. It should match 100%. If not then re-upload the file and check again.
+Verify the folder has the sysupgrade.img file and compare it to the hash you did earlier. It should match 100%. If not then re-upload the file and check again.
 
 ```sh
 sha256sum sysupgrade.img
