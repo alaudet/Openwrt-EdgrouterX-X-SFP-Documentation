@@ -1,6 +1,8 @@
 # OpenWRT instructions for Ubiquity Edgerouter X / X-SFP
 
-The following repo will provide instructions for installing the latest version of OpenWRT 24.10 on Ubiquity's Edgerouter X and X-SFP
+The following repo will provide instructions for installing the latest version of OpenWRT 24.10 on Ubiquity's Edgerouter X and X-SFP.  This procedure is required to allow new kernels as the partition layout on the stock Edgerouter is insufficiently sized.
+
+Update: These instructions were written when 24.10 was the latest version.  They should work fine to just install 25.x where 24.10 is referenced in these docs.
 
 The goal is to share precise information on how to install and configure the latest versions of Openwrt on this particular device.
 
@@ -9,14 +11,6 @@ The goal is to share precise information on how to install and configure the lat
 Documents in this repository
 
 - Installing from Stock Ubiquity Router Software Version
-
-Future Documents
-
-- Upgrade to version 25 from version 19
-
-- Configure VLAN's (e.g. HomeLan, Guest, Iot, Media networks)
-
-- Configure Wireless Networks
 
 # Contributing
 

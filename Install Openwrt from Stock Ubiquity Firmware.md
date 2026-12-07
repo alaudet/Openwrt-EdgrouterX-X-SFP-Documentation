@@ -141,3 +141,5 @@ Openwrt should give you a DHCP address. If not just set one manually at 192.168.
 You now have Openwrt 24.10.x on an Edgerouter X or X SFP.
 
 Login to the Luci web interface at https://192.168.1.1
+
+Upgrade to later versions of Openwrt (i.e. 25.x) the way you normally would.
